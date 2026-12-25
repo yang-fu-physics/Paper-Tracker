@@ -58,7 +58,7 @@ WILEY_RSS: Dict[str, str] = {
 }
 
 ACS_RSS: Dict[str, str] = {
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=nalefd": "Nano Letters",
+    "https://pubs.acs.org/rss/nalefd/currentIssue.xml": "Nano Letters",
     "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=ancac3": "ACS Nano",
 }
 

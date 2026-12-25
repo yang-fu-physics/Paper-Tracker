@@ -26,6 +26,18 @@ import scraper
 import server
 
 
+class FeedConfigurationTests(unittest.TestCase):
+    def test_nano_letters_uses_current_issue_rss(self):
+        self.assertEqual(
+            scraper.ACS_RSS["https://pubs.acs.org/rss/nalefd/currentIssue.xml"],
+            "Nano Letters",
+        )
+        self.assertNotIn(
+            "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=nalefd",
+            scraper.ACS_RSS,
+        )
+
+
 class FilterConcurrencyTests(unittest.IsolatedAsyncioTestCase):
     async def test_limits_concurrent_batches(self):
         active = 0
